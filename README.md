@@ -38,7 +38,6 @@ Switch to drawing mode from design mode
 
 ## OUTPUT
 <img width="1600" height="779" alt="5 2 SOL 1" src="https://github.com/user-attachments/assets/c1f70186-99fc-46f3-9d20-a069481fa5d4" />
-<img width="1600" height="790" alt="5 2 SOL 2" src="https://github.com/user-attachments/assets/ebcf9296-9eb5-4314-bc08-38acf76f928f" />
 <img width="897" height="625" alt="Screenshot 2026-12-03 195828" src="https://github.com/user-attachments/assets/cf51bab4-3415-4af3-92f1-59153b156de0" />
 
 
